@@ -1,62 +1,66 @@
-org.jetbrains.kotlin:kotlin-stdlib	2.2.0	Apache-2.0
-io.flutter:x86_64_release	1.0.0-78fc3012e45889657f72359b005af7beac47ba3d	NOASSERTION
-camera_android	1.0-SNAPSHOT	NOASSERTION
-androidx.annotation:annotation-jvm	1.9.1	Apache-2.0
-flutter_plugin_android_lifecycle	1.0	NOASSERTION
-io.flutter:flutter_embedding_release	1.0.0-78fc3012e45889657f72359b005af7beac47ba3d	NOASSERTION
-androidx.lifecycle:lifecycle-common	2.7.0	Apache-2.0
-org.jetbrains.kotlinx:kotlinx-coroutines-android	1.7.1	Apache-2.0
-org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm	1.7.1	Apache-2.0
-androidx.lifecycle:lifecycle-common-java8	2.7.0	Apache-2.0
-androidx.lifecycle:lifecycle-process	2.7.0	Apache-2.0
-org.jetbrains:annotations	23.0.0	Apache-2.0
-androidx.lifecycle:lifecycle-runtime	2.7.0	Apache-2.0
-androidx.arch.core:core-common	2.2.0	Apache-2.0
-androidx.arch.core:core-runtime	2.2.0	Apache-2.0
-androidx.profileinstaller:profileinstaller	1.3.1	Apache-2.0
-androidx.concurrent:concurrent-futures	1.1.0	Apache-2.0
-com.google.guava:listenablefuture	1.0	Apache-2.0
-androidx.startup:startup-runtime	1.1.1	Apache-2.0
-androidx.tracing:tracing	1.2.0	Apache-2.0
-androidx.lifecycle:lifecycle-viewmodel	2.7.0	Apache-2.0
-androidx.lifecycle:lifecycle-livedata-core	2.7.0	Apache-2.0
-org.jetbrains.kotlin:kotlin-stdlib-jdk8	1.8.20	Apache-2.0
-androidx.lifecycle:lifecycle-livedata	2.7.0	Apache-2.0
-androidx.lifecycle:lifecycle-livedata-core-ktx	2.7.0	Apache-2.0
-androidx.lifecycle:lifecycle-viewmodel-savedstate	2.7.0	Apache-2.0
-androidx.core:core-ktx	1.16.0	Apache-2.0
-androidx.core:core	1.16.0	Apache-2.0
-androidx.annotation:annotation-experimental	1.4.1	Apache-2.0
-androidx.collection:collection-jvm	1.4.2	Apache-2.0
-androidx.core:core-viewtree	1.0.0	Apache-2.0
-androidx.interpolator:interpolator	1.0.0	Apache-2.0
-androidx.versionedparcelable:versionedparcelable	1.1.1	Apache-2.0
-org.jetbrains.kotlin:kotlin-stdlib-jdk7	1.8.20	Apache-2.0
-org.jspecify:jspecify	1.0.0	Apache-2.0
-androidx.savedstate:savedstate	1.2.1	Apache-2.0
-androidx.fragment:fragment	1.7.1	Apache-2.0
-androidx.activity:activity	1.9.3	Apache-2.0
-androidx.loader:loader	1.0.0	Apache-2.0
-androidx.viewpager:viewpager	1.0.0	Apache-2.0
-androidx.customview:customview	1.0.0	Apache-2.0
-androidx.window:window-java	1.2.0	Apache-2.0
-androidx.window:window	1.2.0	Apache-2.0
-androidx.window.extensions.core:core	1.0.0	Apache-2.0
-org.tensorflow:tensorflow-lite	2.11.0	Apache-2.0
-com.getkeepsafe.relinker:relinker	1.4.5	Apache-2.0
-executorch_flutter	1.0.0	NOASSERTION
-com.facebook.fbjni:fbjni	0.7.0	LicenseRef-gnrtd0
-com.facebook.soloader:nativeloader	0.10.5	LicenseRef-gnrtd1
-image_picker_android	1.0-SNAPSHOT	NOASSERTION
-androidx.exifinterface:exifinterface	1.3.7	Apache-2.0
-isar_flutter_libs	1.0	NOASSERTION
-onnxruntime	1.0	NOASSERTION
-path_provider_android	1.0-SNAPSHOT	NOASSERTION
-permission_handler_android	1.0	NOASSERTION
-org.tensorflow:tensorflow-lite-api	2.11.0	Apache-2.0
-receive_sharing_intent	1.6.6	NOASSERTION
-share_plus	1.0-SNAPSHOT	NOASSERTION
-tflite_flutter	1.0	NOASSERTION
-org.tensorflow:tensorflow-lite-gpu	2.11.0	Apache-2.0
-io.flutter:armeabi_v7a_release	1.0.0-78fc3012e45889657f72359b005af7beac47ba3d	NOASSERTION
-io.flutter:arm64_v8a_release	1.0.0-78fc3012e45889657f72359b005af7beac47ba3d	NOASSERTION
+# Third-party licenses
+
+| Dependency | Version | License |
+| --- | --- | --- |
+| `org.jetbrains.kotlin:kotlin-stdlib` | `2.2.0` | Apache-2.0 |
+| `io.flutter:x86_64_release` | `1.0.0-78fc3012e45889657f72359b005af7beac47ba3d` | NOASSERTION |
+| `camera_android` | `1.0-SNAPSHOT` | NOASSERTION |
+| `androidx.annotation:annotation-jvm` | `1.9.1` | Apache-2.0 |
+| `flutter_plugin_android_lifecycle` | `1.0` | NOASSERTION |
+| `io.flutter:flutter_embedding_release` | `1.0.0-78fc3012e45889657f72359b005af7beac47ba3d` | NOASSERTION |
+| `androidx.lifecycle:lifecycle-common` | `2.7.0` | Apache-2.0 |
+| `org.jetbrains.kotlinx:kotlinx-coroutines-android` | `1.7.1` | Apache-2.0 |
+| `org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm` | `1.7.1` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-common-java8` | `2.7.0` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-process` | `2.7.0` | Apache-2.0 |
+| `org.jetbrains:annotations` | `23.0.0` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-runtime` | `2.7.0` | Apache-2.0 |
+| `androidx.arch.core:core-common` | `2.2.0` | Apache-2.0 |
+| `androidx.arch.core:core-runtime` | `2.2.0` | Apache-2.0 |
+| `androidx.profileinstaller:profileinstaller` | `1.3.1` | Apache-2.0 |
+| `androidx.concurrent:concurrent-futures` | `1.1.0` | Apache-2.0 |
+| `com.google.guava:listenablefuture` | `1.0` | Apache-2.0 |
+| `androidx.startup:startup-runtime` | `1.1.1` | Apache-2.0 |
+| `androidx.tracing:tracing` | `1.2.0` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-viewmodel` | `2.7.0` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-livedata-core` | `2.7.0` | Apache-2.0 |
+| `org.jetbrains.kotlin:kotlin-stdlib-jdk8` | `1.8.20` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-livedata` | `2.7.0` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-livedata-core-ktx` | `2.7.0` | Apache-2.0 |
+| `androidx.lifecycle:lifecycle-viewmodel-savedstate` | `2.7.0` | Apache-2.0 |
+| `androidx.core:core-ktx` | `1.16.0` | Apache-2.0 |
+| `androidx.core:core` | `1.16.0` | Apache-2.0 |
+| `androidx.annotation:annotation-experimental` | `1.4.1` | Apache-2.0 |
+| `androidx.collection:collection-jvm` | `1.4.2` | Apache-2.0 |
+| `androidx.core:core-viewtree` | `1.0.0` | Apache-2.0 |
+| `androidx.interpolator:interpolator` | `1.0.0` | Apache-2.0 |
+| `androidx.versionedparcelable:versionedparcelable` | `1.1.1` | Apache-2.0 |
+| `org.jetbrains.kotlin:kotlin-stdlib-jdk7` | `1.8.20` | Apache-2.0 |
+| `org.jspecify:jspecify` | `1.0.0` | Apache-2.0 |
+| `androidx.savedstate:savedstate` | `1.2.1` | Apache-2.0 |
+| `androidx.fragment:fragment` | `1.7.1` | Apache-2.0 |
+| `androidx.activity:activity` | `1.9.3` | Apache-2.0 |
+| `androidx.loader:loader` | `1.0.0` | Apache-2.0 |
+| `androidx.viewpager:viewpager` | `1.0.0` | Apache-2.0 |
+| `androidx.customview:customview` | `1.0.0` | Apache-2.0 |
+| `androidx.window:window-java` | `1.2.0` | Apache-2.0 |
+| `androidx.window:window` | `1.2.0` | Apache-2.0 |
+| `androidx.window.extensions.core:core` | `1.0.0` | Apache-2.0 |
+| `org.tensorflow:tensorflow-lite` | `2.11.0` | Apache-2.0 |
+| `com.getkeepsafe.relinker:relinker` | `1.4.5` | Apache-2.0 |
+| `executorch_flutter` | `1.0.0` | NOASSERTION |
+| `com.facebook.fbjni:fbjni` | `0.7.0` | LicenseRef-gnrtd0 |
+| `com.facebook.soloader:nativeloader` | `0.10.5` | LicenseRef-gnrtd1 |
+| `image_picker_android` | `1.0-SNAPSHOT` | NOASSERTION |
+| `androidx.exifinterface:exifinterface` | `1.3.7` | Apache-2.0 |
+| `isar_flutter_libs` | `1.0` | NOASSERTION |
+| `onnxruntime` | `1.0` | NOASSERTION |
+| `path_provider_android` | `1.0-SNAPSHOT` | NOASSERTION |
+| `permission_handler_android` | `1.0` | NOASSERTION |
+| `org.tensorflow:tensorflow-lite-api` | `2.11.0` | Apache-2.0 |
+| `receive_sharing_intent` | `1.6.6` | NOASSERTION |
+| `share_plus` | `1.0-SNAPSHOT` | NOASSERTION |
+| `tflite_flutter` | `1.0` | NOASSERTION |
+| `org.tensorflow:tensorflow-lite-gpu` | `2.11.0` | Apache-2.0 |
+| `io.flutter:armeabi_v7a_release` | `1.0.0-78fc3012e45889657f72359b005af7beac47ba3d` | NOASSERTION |
+| `io.flutter:arm64_v8a_release` | `1.0.0-78fc3012e45889657f72359b005af7beac47ba3d` | NOASSERTION |
